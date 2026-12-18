@@ -128,7 +128,7 @@ export function Dialog({
           {dismissible && (
             <Button
               variant="ghost"
-              size="sm"
+              size="icon"
               onClick={onClose}
               aria-label={`Close ${title}`}
               className="h-8 w-8 p-0 rounded-lg"
