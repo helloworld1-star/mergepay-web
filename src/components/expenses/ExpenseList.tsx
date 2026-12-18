@@ -85,7 +85,7 @@ export function ExpenseList({
   }
 
   return (
-    <div className={`space-y-3 ${className}`}>
+    <div className={`space-y-3 w-full overflow-x-hidden ${className}`}>
       {!hideFilterBar && (
         <ExpenseFilterBar
           value={filters as ActivityFilters}

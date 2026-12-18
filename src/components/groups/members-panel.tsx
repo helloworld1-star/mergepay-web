@@ -162,7 +162,7 @@ export function MembersPanel({
         {detail.members.map((m) => {
           const isSelf = m.userId === currentUserId;
           return (
-            <Card key={m.id} className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-3">
+            <Card key={m.id} className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 p-4 sm:p-3">
               <div className="flex min-w-0 items-center gap-3">
                 <Avatar user={m.user} />
                 <div className="min-w-0">
