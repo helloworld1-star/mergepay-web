@@ -82,6 +82,7 @@ export function CreateGroupDialog({
       onClose={onClose}
       title="New group"
       description="Name a new circle. You can invite members once it exists."
+      dismissible={true}
     >
       <form onSubmit={submit} className="space-y-4">
         <div>
@@ -101,7 +102,7 @@ export function CreateGroupDialog({
             }}
             placeholder="Apartment 4B, Lagos trip…"
             maxLength={60}
-            data-autofocus
+            /* removed data-autofocus to let dialog manage focus correctly */
             aria-invalid={nameError() ? true : undefined}
             aria-describedby={nameError() ? "g-name-error" : undefined}
             className={nameError() ? "border-flamingo" : undefined}

@@ -131,7 +131,7 @@ export default function GroupDetailPage() {
       balancesQuery.refetch();
       settlementsQuery.refetch();
     }}>
-      <div className="space-y-6">
+      <div className="space-y-6 px-4 sm:px-6">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Link href="/dashboard">
             <Button variant="ghost" size="sm">
