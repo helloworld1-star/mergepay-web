@@ -102,7 +102,7 @@ export function CreateGroupDialog({
             }}
             placeholder="Apartment 4B, Lagos trip…"
             maxLength={60}
-            data-autofocus
+            /* removed data-autofocus to let dialog manage focus correctly */
             aria-invalid={nameError() ? true : undefined}
             aria-describedby={nameError() ? "g-name-error" : undefined}
             className={nameError() ? "border-flamingo" : undefined}
