@@ -21,15 +21,17 @@ export function BalanceCard({
   isPending = false,
 }: BalanceCardProps) {
   return (
-    <SkeletonBoundary isPending={isPending} skeleton={<BalanceCardSkeleton className={className} />}>
-      <Card className={className}>
-        <CardContent className="p-4 space-y-1">
-          <p className="text-[10px] uppercase tracking-widest text-ink/50">{label}</p>
-          <div className="font-mono text-2xl font-bold">
-            <Money value={amount} assetCode={assetCode} />
-          </div>
-        </CardContent>
-      </Card>
-    </SkeletonBoundary>
+    <div className="w-full max-w-full overflow-hidden p-2 sm:p-4 min-h-[44px] flex flex-col justify-center">
+      <SkeletonBoundary isPending={isPending} skeleton={<BalanceCardSkeleton className={className} />}>
+        <Card className={className}>
+          <CardContent className="p-4 space-y-1">
+            <p className="text-[10px] uppercase tracking-widest text-ink/50">{label}</p>
+            <div className="font-mono text-2xl font-bold">
+              <Money value={amount} assetCode={assetCode} />
+            </div>
+          </CardContent>
+        </Card>
+      </SkeletonBoundary>
+    </div>
   );
 }

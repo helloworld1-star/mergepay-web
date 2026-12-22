@@ -131,10 +131,10 @@ export default function GroupDetailPage() {
       balancesQuery.refetch();
       settlementsQuery.refetch();
     }}>
-      <div className="space-y-6">
+      <div className="space-y-6 max-w-full overflow-x-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <Link href="/dashboard">
-            <Button variant="ghost" size="sm">
+            <Button variant="ghost" size="sm" className="min-h-[44px] min-w-[44px]">
               <ArrowLeft className="h-4 w-4 mr-1" /> Back to Dashboard
             </Button>
           </Link>
@@ -145,6 +145,7 @@ export default function GroupDetailPage() {
               onClick={() => setExportOpen(true)}
               disabled={!hasExportableHistory(expenses, settlements)}
               aria-label="Export group expense history"
+              className="min-h-[44px]"
               title={
                 hasExportableHistory(expenses, settlements)
                   ? undefined
@@ -159,6 +160,7 @@ export default function GroupDetailPage() {
               onClick={() => setShareQrOpen(true)}
               aria-label="Share group QR code"
               data-testid="group-share-qr"
+              className="min-h-[44px]"
             >
               <QrCode className="h-4 w-4 mr-1" aria-hidden /> Share QR
             </Button>
@@ -167,13 +169,14 @@ export default function GroupDetailPage() {
               onClick={() => setScanQrOpen(true)}
               aria-label="Scan a group invite QR code"
               data-testid="group-scan-qr"
+              className="min-h-[44px]"
             >
               <ScanLine className="h-4 w-4 mr-1" aria-hidden /> Scan QR
             </Button>
-            <Button variant="outline" onClick={() => setInviteOpen(true)}>
+            <Button variant="outline" onClick={() => setInviteOpen(true)} className="min-h-[44px]">
               <Users className="h-4 w-4 mr-1" /> Invite
             </Button>
-            <Button onClick={() => setAddExpenseOpen(true)} data-testid="group-add-expense">
+            <Button onClick={() => setAddExpenseOpen(true)} data-testid="group-add-expense" className="min-h-[44px]">
               <Plus className="h-4 w-4 mr-1" /> Add Expense
             </Button>
           </div>
